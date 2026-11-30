@@ -18,6 +18,16 @@ A community package, not made or supported by Umbraco HQ. Requires Umbraco 17 (1
 
 ![A writer's backoffice before and after: the Welcome tab and search hidden](https://raw.githubusercontent.com/PascalA94/Umbraco.Community.BackofficeTidy/main/assets/screenshots/screenshot-01-before-after.png)
 
+## Screenshots
+
+![The rules in appsettings.json, and the result for a writer](https://raw.githubusercontent.com/PascalA94/Umbraco.Community.BackofficeTidy/main/assets/screenshots/screenshot-02-rules-in-appsettings.png)
+
+The rules in appsettings.json, and the result for a writer.
+
+![A writer and an editor with the same rules](https://raw.githubusercontent.com/PascalA94/Umbraco.Community.BackofficeTidy/main/assets/screenshots/screenshot-03-writer-vs-editor.png)
+
+A writer and an editor with the same rules: the editor keeps the search header app, because that rule is only for writers.
+
 ## Supported versions
 
 | Package version | Umbraco |
