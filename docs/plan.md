@@ -31,7 +31,7 @@
 - **Hiding is not access control.** The README says so first (spec 5).
 - **CI** (README rules):
   - a four-leg .NET matrix (lines 17 and 18 × floor and latest);
-  - a `client` job (build, Vitest, drift check, XSS grep, `tsc --noEmit` against `@umbraco-cms/backoffice@^18.3.0` and `19.0.0-rc1`);
+  - a `client` job (build, Vitest, drift check, XSS grep, `tsc --noEmit` against `@umbraco-cms/backoffice@^18.3.0` and `19.0.0`);
   - gitleaks per PR commit, osv-scanner with `osv-scanner.toml`, check-vulnerable;
   - `release-checks.yml` is `workflow_dispatch` only; no NuGet cache in `publish.yml`; Dependabot `open-pull-requests-limit: 0`; SHA-pinned actions.
 - **CI and GitHub rules (Pascal, 2026-11-04):** the portfolio README.md section "Build approach → CI and GitHub rules" overrides this plan's CI and GitHub tasks: public repo before the first CI push, fast PR checks only, e2e and SQL Server in a manual release-checks.yml, no credentials in workflows (random per-run passwords), e2e locators scoped to visible elements, and the first GitHub CI run planned as its own step before any release tag.

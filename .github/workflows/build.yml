@@ -136,7 +136,7 @@ jobs:
           cd "$tmp"
           rm -rf node_modules
           npm ci --ignore-scripts
-          npm i --no-save --ignore-scripts "@umbraco-cms/backoffice@19.0.0-rc1"
+          npm i --no-save --ignore-scripts "@umbraco-cms/backoffice@19.0.0"
           npx tsc --noEmit
 
   secrets:
