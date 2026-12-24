@@ -70,8 +70,6 @@ jobs:
   e2e:
     name: e2e (${{ matrix.line }} ${{ matrix.leg }})
     runs-on: ubuntu-latest
-    # 19 is a release candidate line: its e2e result is advisory (a failure shows green), so the last step records it.
-    continue-on-error: ${{ matrix.line == '19' }}
     strategy:
       fail-fast: false
       matrix:
@@ -175,8 +173,3 @@ jobs:
             tests/e2e/playwright-report
             tests/e2e/test-results
             demo.log
-
-      - name: Record 19 e2e failure
-        if: failure() && matrix.line == '19'
-        run: |
-          echo "19 e2e FAILED (${{ matrix.leg }}): see the Playwright report artifact" >> "$GITHUB_STEP_SUMMARY"

@@ -11,7 +11,7 @@
     these two properties (17.*, 18.* or, for 19, 19.*-*) and restore unlocked (force-evaluate, RestoreLockedMode=false);
     the lock files they rewrite are never committed. Nothing else overrides these properties.
 
-    Floors never go below 17.8.2 / 18.3.2 / 19.0.0-rc1: 17.8.2 and 18.3.2 sit above the 27 Oct 2026 advisories and
+    Floors never go below 17.8.2 / 18.3.2 / 19.0.0: 17.8.2 and 18.3.2 sit above the 27 Oct 2026 advisories and
     GHSA-348f-9mg8-rhv4 (Examine members index, published 17 Nov 2026, a repository advisory osv does not see). Lowering
     one needs a security review first.
   -->
@@ -23,16 +23,19 @@
     <UmbracoFloor>17.8.2</UmbracoFloor>
     <UmbracoNextMajor>18.0.0</UmbracoNextMajor>
     <DefineConstants>$(DefineConstants);UMBRACO_17</DefineConstants>
+    <PatchedDotnetVersion>10.0.16</PatchedDotnetVersion>
   </PropertyGroup>
   <PropertyGroup Condition="'$(UmbracoMajor)' == '18'">
     <UmbracoFloor>18.3.2</UmbracoFloor>
     <UmbracoNextMajor>19.0.0</UmbracoNextMajor>
     <DefineConstants>$(DefineConstants);UMBRACO_18</DefineConstants>
+    <PatchedDotnetVersion>10.0.16</PatchedDotnetVersion>
   </PropertyGroup>
   <PropertyGroup Condition="'$(UmbracoMajor)' == '19'">
-    <UmbracoFloor>19.0.0-rc1</UmbracoFloor>
+    <UmbracoFloor>19.0.0</UmbracoFloor>
     <UmbracoNextMajor>20.0.0</UmbracoNextMajor>
     <DefineConstants>$(DefineConstants);UMBRACO_19</DefineConstants>
+    <PatchedDotnetVersion>11.0.1</PatchedDotnetVersion>
     <LineTfm>net11.0</LineTfm>
   </PropertyGroup>
   <PropertyGroup Condition="'$(UmbracoMajor)' != '19'">
